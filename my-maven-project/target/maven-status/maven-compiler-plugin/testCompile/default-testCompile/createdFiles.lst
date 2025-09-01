@@ -1,0 +1,9 @@
+pojoclasses\UserResponse.class
+testngTests\CheckLinks.class
+apiTests\ReqRes.class
+pojoclasses\RegisterRequest.class
+stepdefs\LoginTest.class
+runners\TestRunner.class
+pojoclasses\GetUsers.class
+testngTests\LoginTestTestNG.class
+apiTests\ErrorCheck.class
